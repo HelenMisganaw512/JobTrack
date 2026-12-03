@@ -70,3 +70,25 @@ npm run dev
 ```
 
 Open **http://localhost:5173** in your browser.
+
+## Technologies Used
+
+### Frontend
+- React.js
+- JavaScript
+- HTML5
+- CSS3
+- Vite
+
+### Backend
+- Node.js
+- Express.js
+- REST API
+
+### Database
+- SQLite
+
+### Development Tools
+- Git
+- GitHub
+- VS Code
