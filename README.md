@@ -4,6 +4,12 @@ JobTrack is a full-stack web application designed to help students and job seeke
 
 It provides a centralized dashboard to track application progress, update statuses, search and filter applications, and keep important application details organized.
 
+## Screenshots
+
+### Dashboard
+
+![JobTrack Dashboard](./jobtrack-dashboard.jpg)
+
 ## Features
 
 - **Summary Dashboard:** Live counts for Total, Applied, Interview, Offer, and Rejected applications.
