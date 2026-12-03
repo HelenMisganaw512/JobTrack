@@ -1,5 +1,9 @@
 # JobTrack — Internship & Job Application Tracker
 
+JobTrack is a full-stack web application designed to help students and job seekers organize and manage their internship and job applications in one place.
+
+It provides a centralized dashboard to track application progress, update statuses, search and filter applications, and keep important application details organized.
+
 ## Features
 
 - **Summary Dashboard:** Live counts for Total, Applied, Interview, Offer, and Rejected applications.
