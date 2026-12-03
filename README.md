@@ -1,7 +1,5 @@
 # JobTrack — Internship & Job Application Tracker
 
-A beginner-friendly, full-stack web application built with **React + Vite (JavaScript)**, **Node.js + Express**, and **SQLite** (`node:sqlite`).
-
 ## Features
 
 - **Summary Dashboard:** Live counts for Total, Applied, Interview, Offer, and Rejected applications.
